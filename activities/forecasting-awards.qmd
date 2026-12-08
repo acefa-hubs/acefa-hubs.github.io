@@ -75,11 +75,101 @@ The most performant forecasts across New Zealand case incidence.
 
 ### 2025
 
-*Coming soon.*
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-trophy-fill me-2"></i>Best and Fairest {.card-title .mt-0}
+
+The most performant forecasts across all Australian series.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Alec Henderson  
+[University of Queensland]{.text-muted .small}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-graph-up-arrow me-2"></i>Peak Performer {.card-title .mt-0}
+
+The most performant forecasts for the week before and after epidemic peaks.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Adeshina Adekunle  
+[Defence Science and Technology Group]{.text-muted .small}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-calendar-range me-2"></i>Long Short {.card-title .mt-0}
+
+Best performance for forecasts 22 to 28 days ahead (the fourth and final week in the forecast horizon) for all Australian series.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Adeshina Adekunle  
+[Defence Science and Technology Group]{.text-muted .small}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-geo-alt-fill me-2"></i>Kiwi Kudos {.card-title .mt-0}
+
+The most performant forecasts across New Zealand case incidence.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Michael Plank  
+[University of Canterbury]{.text-muted .small}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-arrow-up-right-circle-fill me-2"></i>Most Improved {.card-title .mt-0}
+
+Greatest improvement in forecast performance across the season.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Rob Moss  
+[University of Melbourne]{.text-muted .small}
+:::
+:::
+:::
+
+:::
 
 ### 2024
 
-*Coming soon.*
+_The 2024 season was our pilot forecasting season, and as such we only produced forecasts for Victoria._
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-trophy-fill me-2"></i>Overall Winner {.card-title .mt-0}
+
+Most performant across Victorian case incidence series.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Henry Ye  
+[Defence Science and Technology Group]{.text-muted .small}
+:::
+:::
+:::
+
+:::
 
 :::
 
