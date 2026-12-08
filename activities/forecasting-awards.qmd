@@ -1,0 +1,88 @@
+---
+title: "**Australia-Aotearoa Forecasting Hub Awards**"
+description: "Annual awards recognising the forecasters who produce the best forecasts during the Winter Situational Assessment season."
+title-block-banner: "#262261"
+title-block-banner-color: white
+toc: false
+sidebar: false
+---
+
+Every season, awards are presented to the forecasters who produce the best forecasts as part of the [Annual Winter Situational Assessment Program](winter-assessment.qmd).
+
+::: {.panel-tabset}
+
+### 2026
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-trophy-fill me-2"></i>Best and Fairest {.card-title .mt-0}
+
+The most performant forecasts across all Australian series.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Ruarai Tobin  
+[University of Melbourne]{.text-muted .small}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-graph-up-arrow me-2"></i>Peak Performer {.card-title .mt-0}
+
+The most performant forecasts for the week before and after epidemic peaks.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Alec Henderson  
+[University of Queensland]{.text-muted .small}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-calendar-range me-2"></i>Long Short {.card-title .mt-0}
+
+Best performance for forecasts 22 to 28 days ahead (the fourth and final week in the forecast horizon) for all Australian series.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Henry Ye and Adeshina Adekunle  
+[Defence Science and Technology Group]{.text-muted .small}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+#### <i class="bi bi-geo-alt-fill me-2"></i>Kiwi Kudos {.card-title .mt-0}
+
+The most performant forecasts across New Zealand case incidence.
+:::
+::: {.card-footer .bg-transparent}
+**Winner:** Ruarai Tobin  
+[University of Melbourne]{.text-muted .small}
+:::
+:::
+:::
+
+:::
+
+### 2025
+
+*Coming soon.*
+
+### 2024
+
+*Coming soon.*
+
+:::
+
+<br>
+
+![](/images/Logos.jpg){fig-alt="ACEFA team logos" width=100% }
