@@ -1,10 +1,17 @@
 [
   {
-    "objectID": "activities/data.html",
-    "href": "activities/data.html",
-    "title": "Data",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ACEFA",
     "section": "",
-    "text": "ACEFA is working to optimise the design of disease surveillance studies to maximise the information gained from public health data while minimising surveillance resources."
+    "text": "Australia-Aotearoa Consortium for Epidemic Forecasting & Analytics\n\n\n\n\n\nWorking to support the timely, effective response to epidemic diseases in Australia and New Zealand through real-time data analytics, modelling, and forecasting.\n \n\n\n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDecision Support\n\n\nGenerate and share real-time analyses with decision-makers in Australia and New Zealand.\n\n\n\n\n\n\n\n\n\n\n\n\nMethods and Tools\n\n\nAdvance methods and software tools for epidemic analysis.\n\n\n\n\n\n\n\n\n\n\n\n\nData\n\n\nInform the design of surveillance studies to optimise data collection for public health action.\n\n\n\n\n\n\n\n\n\n\n\n\nEngagement\n\n\nDevelop and maintain a community of practice among key stakeholders.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "activities/forecasting-awards.html",
+    "href": "activities/forecasting-awards.html",
+    "title": "Australia-Aotearoa Forecasting Hub Awards",
+    "section": "",
+    "text": "Every season, awards are presented to the forecasters who produce the best forecasts as part of the Annual Winter Situational Assessment Program.\n\n202620252024\n\n\n\n\n\n\nBest and Fairest\nThe most performant forecasts across all Australian series.\n\n\nWinner: Ruarai Tobin\nUniversity of Melbourne\n\n\n\n\n\n\nPeak Performer\nThe most performant forecasts for the week before and after epidemic peaks.\n\n\nWinner: Alec Henderson\nUniversity of Queensland\n\n\n\n\n\n\nLong Short\nBest performance for forecasts 22 to 28 days ahead (the fourth and final week in the forecast horizon) for all Australian series.\n\n\nWinner: Henry Ye and Adeshina Adekunle\nDefence Science and Technology Group\n\n\n\n\n\n\nKiwi Kudos\nThe most performant forecasts across New Zealand case incidence.\n\n\nWinner: Ruarai Tobin\nUniversity of Melbourne\n\n\n\n\n\n\nComing soon.\n\n\nComing soon."
   },
   {
     "objectID": "activities/scenario-modelling.html",
@@ -28,20 +35,6 @@
     "text": "ACEFA works to advance methods and software tools for epidemic analysis, forecasting, and scenario modelling, drawing on multiple data sources. We have established a Community of Practice to support the development and application of new methods, open-source research software tools, and knowledge for:\n\nUnderstanding the state of an epidemic and predicting its future course, including the potential for public health measures to reduce disease burden.\nRisk assessment and early characterisation of emerging and resurgent epidemic disease threats.\nOptimal study designs and indicators for infectious disease surveillance.\n\n\n\n\n\n\n\n\n\nDr Saras Windecker\nSoftware chair\nThe Kids Research Institute Australia, Perth, WA\nsaras.windecker@thekids.org.au\n\nDr Oliver Eales\nMethods chair\nUniversity of Melbourne, Melbourne, VIC\noliver.eales@unimelb.edu.au"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "ACEFA aims to support the timely, effective response to epidemic diseases in Australia through real-time data analytics, modelling, and forecasting. Our work builds on a national seasonal influenza forecasting program (2014–19) and COVID-19 situational assessment consortium (2020–23).\n\nTeam\nACEFA involves multiple academic research groups from across Australia and New Zealand, including:\n\nInfectious Disease Dynamics Unit, Department of Epidemiology and Biostatistics, The University of Melbourne, Victoria, Australia\nInfectious Disease Ecology and Modelling Team, The Kids Research Institute Australia, Western Australia, Australia\nDefence Science and Technology Group, Department of Defence, Australia\nDepartment of Econometrics & Business Statistics, Monash University, Victoria, Australia\nInfectious Disease Dynamics and Interventions Group, School of Population Health, University of New South Wales, New South Wales, Australia\nInfectious Disease Epidemiology and Modelling, National Centre for Epidemiology and Population Health, Australian National University, Canberra, Australia\nInfectious diseases modelling and Epidemiology Group, Australian Institute of Tropical Health and Medicine, James Cook University, Queensland, Australia\nAdelaide Data Science Centre, University of Adelaide, South Australia, Australia\nSchool of Mathematics and Statistics, University of Canterbury, New Zealand.\n\n\n\n\n\n\n\nLaunch of ACEFA in 2025\n\n\n\nExecutives\n\n\n\n\n\n\n\n\nA/Prof Freya Shearer\nUniversity of Melbourne, Melbourne, VIC\nfreya.shearer@unimelb.edu.au\n\nProf Nick Golding\nThe Kids Research Institute Australia, Perth, WA\n\n\nProf Emma McBryde\nJames Cook University, QLD\n\n\n\n\nProf Michael Plank\nUniversity of Canterbury, New Zealand\n\nProf James Wood\nUniversity of New South Wales, Sydney, NSW\n\nProf James McCaw\nUniversity of Melbourne, Melbourne, VIC\n\n\n\nProf Rob Hyndman\nMonash University, Melbourne, VIC\n\nDr Alexandra Hogan\nUniversity of New South Wales, Sydney, NSW\n\nDr Peter Dawson\nDepartment of Defence\n\n\n\nA/Prof David Price\nUniversity of Melbourne, Melbourne, VIC\n\nProf Kathryn Glass\nAustralian National University, Canberra, ACT\n\nDr Andrew Black\nUniversity of Adelaide, Adelaide, SA\n\n\n\n\n\n\nContact Us\n\n\n\n\n\n\nEmily Kay\nResearch manager\nUniversity of Melbourne, Melbourne, VIC\nemily.kay@unimelb.edu.au"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "ACEFA",
-    "section": "",
-    "text": "Australia-Aotearoa Consortium for Epidemic Forecasting & Analytics\n\n\n\n\n\nWorking to support the timely, effective response to epidemic diseases in Australia and New Zealand through real-time data analytics, modelling, and forecasting.\n \n\n\n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDecision Support\n\n\nGenerate and share real-time analyses with decision-makers in Australia and New Zealand.\n\n\n\n\n\n\n\n\n\n\n\n\nMethods and Tools\n\n\nAdvance methods and software tools for epidemic analysis.\n\n\n\n\n\n\n\n\n\n\n\n\nData\n\n\nInform the design of surveillance studies to optimise data collection for public health action.\n\n\n\n\n\n\n\n\n\n\n\n\nEngagement\n\n\nDevelop and maintain a community of practice among key stakeholders.\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "activities/winter-assessment.html",
     "href": "activities/winter-assessment.html",
     "title": "Winter Situational Assessment",
@@ -56,6 +49,13 @@
     "text": "The clinical burden from acute viral respiratory infections during winter months will often be the result of multiple concurrent epidemics. In temperate regions, many countries experienced overlapping epidemics of influenza, RSV and COVID-19, exerting unusual pressure on ICU capacity during winter months. Short-term forecasting of epidemic activity can help to enable rapid understanding of the status of concurrent epidemics and preparation for any increased impact on healthcare services.\nThe project has the following aims:\n\nTo generate real-time epidemic analysis of COVID-19, influenza, and RSV in Australia and New Zealand.\nTo develop enhanced methods for epidemic situational assessment of viral respiratory pathogens.\nTo assess forecast utility and public health value through both statistical performance evaluation and engagement with public health partners.\n\n \n\n\n\n\n\n\nCover page of weekly reports provided to public health partners in Australia and New Zealand during winter months.\n\n \n\n\n\n\n\n\n\n\nDr Oliver Eales\nAnalyst and Reporting Lead\nUniversity of Melbourne, Melbourne, VIC\noliver.eales@unimelb.edu.au\n\nDr Alec Henderson\nForecaster\nUniversity of Queensland, Brisbane, QLD\n\n\nDr Rob Moss\nForecaster\nUniversity of Melbourne, Melbourne, VIC\n\n\n\n\nDr Adeshina Adekunle\nForecaster\nDepartment of Defence\n\nProf Michael Plank\nForecaster\nUniversity of Canterbury, New Zealand\n\nDr Andrew Black\nForecaster\nAdelaide University, Adelaide, SA\n\n\n\nMitchell O’Hara-Wild\nForecast Evaluation Lead\nMonash University, Melbourne, VIC\n\nDr Kate Senior\nHub Data Lead\nUniversity of Melbourne, Melbourne, VIC\n\nRuarai Tobin\nForecaster and Hub Software Lead\nUniversity of Melbourne, Melbourne, VIC\n\n\n\nDr Alys Young\nHub Research Assistant\nUniversity of Melbourne, Melbourne, VIC"
   },
   {
+    "objectID": "activities/winter-assessment.html#australia-aotearoa-forecasting-hub-awards",
+    "href": "activities/winter-assessment.html#australia-aotearoa-forecasting-hub-awards",
+    "title": "Winter Situational Assessment",
+    "section": "Australia-Aotearoa Forecasting Hub Awards",
+    "text": "Australia-Aotearoa Forecasting Hub Awards\nEvery season, awards are presented to the forecasters who produce the best forecasts. See the Australia-Aotearoa Forecasting Hub Awards page for award categories and winners."
+  },
+  {
     "objectID": "activities/decision-support.html",
     "href": "activities/decision-support.html",
     "title": "Decision Support",
@@ -63,10 +63,24 @@
     "text": "ACEFA has two active programs related to decision support:\nAnnual Winter Situational Assessment Program – predicting past, current, and short-term future trends in respiratory virus activity to support public health awareness and response.\nScenario Modelling Hub – generate multi-model evidence to support decision-making on the implementation of public health interventions.\n \n\n\n\n\n\n\n© ACEFA 2025"
   },
   {
+    "objectID": "activities/data.html",
+    "href": "activities/data.html",
+    "title": "Data",
+    "section": "",
+    "text": "ACEFA is working to optimise the design of disease surveillance studies to maximise the information gained from public health data while minimising surveillance resources."
+  },
+  {
     "objectID": "activities/engagement.html",
     "href": "activities/engagement.html",
     "title": "Engagement",
     "section": "",
     "text": "Enhancing collaboration at the science-policy interface to support state, national, and regional public health decision-making is a core goal for ACEFA.\nACEFA is establishing processes for wider collaboration and participation, particularly through our Winter Situational Assessment Program (including the Forecasting Hub) and Scenario Modelling Hub.\n \n\n\n\n\n\n\nEngagement activities undertaken by members of ACEFA in 2025, including conference talks, poster presentations, and teaching short courses."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "ACEFA aims to support the timely, effective response to epidemic diseases in Australia through real-time data analytics, modelling, and forecasting. Our work builds on a national seasonal influenza forecasting program (2014–19) and COVID-19 situational assessment consortium (2020–23).\n\nTeam\nACEFA involves multiple academic research groups from across Australia and New Zealand, including:\n\nInfectious Disease Dynamics Unit, Department of Epidemiology and Biostatistics, The University of Melbourne, Victoria, Australia\nInfectious Disease Ecology and Modelling Team, The Kids Research Institute Australia, Western Australia, Australia\nDefence Science and Technology Group, Department of Defence, Australia\nDepartment of Econometrics & Business Statistics, Monash University, Victoria, Australia\nInfectious Disease Dynamics and Interventions Group, School of Population Health, University of New South Wales, New South Wales, Australia\nInfectious Disease Epidemiology and Modelling, National Centre for Epidemiology and Population Health, Australian National University, Canberra, Australia\nInfectious diseases modelling and Epidemiology Group, Australian Institute of Tropical Health and Medicine, James Cook University, Queensland, Australia\nAdelaide Data Science Centre, University of Adelaide, South Australia, Australia\nSchool of Mathematics and Statistics, University of Canterbury, New Zealand.\n\n\n\n\n\n\n\nLaunch of ACEFA in 2025\n\n\n\nExecutives\n\n\n\n\n\n\n\n\nA/Prof Freya Shearer\nUniversity of Melbourne, Melbourne, VIC\nfreya.shearer@unimelb.edu.au\n\nProf Nick Golding\nThe Kids Research Institute Australia, Perth, WA\n\n\nProf Emma McBryde\nJames Cook University, QLD\n\n\n\n\nProf Michael Plank\nUniversity of Canterbury, New Zealand\n\nProf James Wood\nUniversity of New South Wales, Sydney, NSW\n\nProf James McCaw\nUniversity of Melbourne, Melbourne, VIC\n\n\n\nProf Rob Hyndman\nMonash University, Melbourne, VIC\n\nDr Alexandra Hogan\nUniversity of New South Wales, Sydney, NSW\n\nDr Peter Dawson\nDepartment of Defence\n\n\n\nA/Prof David Price\nUniversity of Melbourne, Melbourne, VIC\n\nProf Kathryn Glass\nAustralian National University, Canberra, ACT\n\nDr Andrew Black\nUniversity of Adelaide, Adelaide, SA\n\n\n\n\n\n\nContact Us\n\n\n\n\n\n\nEmily Kay\nResearch manager\nUniversity of Melbourne, Melbourne, VIC\nemily.kay@unimelb.edu.au"
   }
 ]
