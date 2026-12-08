@@ -56,4 +56,10 @@ The project has the following aims:
 
 <br>
 
+## Australia-Aotearoa Forecasting Hub Awards
+
+Every season, awards are presented to the forecasters who produce the best forecasts. See the [Australia-Aotearoa Forecasting Hub Awards](forecasting-awards.qmd) page for award categories and winners.
+
+<br>
+
 ![](/images/Logos.jpg){fig-alt="ACEFA team logos" width=100% }
