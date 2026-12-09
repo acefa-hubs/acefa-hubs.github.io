@@ -46,7 +46,7 @@ The most performant forecasts for the week before and after epidemic peaks.
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100 .shadow-sm}
 ::: {.card-body}
-#### <i class="bi bi-calendar-range me-2"></i>Long Short {.card-title .mt-0}
+#### <i class="bi bi-calendar-range me-2"></i>Long Shot {.card-title .mt-0}
 
 Best performance for forecasts 22 to 28 days ahead (the fourth and final week in the forecast horizon) for all Australian series.
 :::
@@ -108,7 +108,7 @@ The most performant forecasts for the week before and after epidemic peaks.
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100 .shadow-sm}
 ::: {.card-body}
-#### <i class="bi bi-calendar-range me-2"></i>Long Short {.card-title .mt-0}
+#### <i class="bi bi-calendar-range me-2"></i>Long Shot {.card-title .mt-0}
 
 Best performance for forecasts 22 to 28 days ahead (the fourth and final week in the forecast horizon) for all Australian series.
 :::
